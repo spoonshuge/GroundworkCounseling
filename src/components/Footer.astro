@@ -1,0 +1,54 @@
+---
+const baseUrl = '/GroundworkCounseling';
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="bg-slate-deep text-neutral-warm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+      <!-- Contact Info -->
+      <div>
+        <h3 class="font-serif text-lg font-semibold mb-4">Contact</h3>
+        <address class="not-italic text-sm space-y-2 text-neutral-mid">
+          <p>6065 Lake Forrest Drive NW<br>Suite 250<br>Sandy Springs, GA 30328</p>
+          <p class="pt-2">
+            <a href={`${baseUrl}/contact`} class="hover:text-sage transition-colors">
+              Request a Free Consultation →
+            </a>
+          </p>
+        </address>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="font-serif text-lg font-semibold mb-4">Quick Links</h3>
+        <nav aria-label="Footer navigation">
+          <ul class="space-y-2 text-sm">
+            <li><a href={`${baseUrl}/about`} class="text-neutral-mid hover:text-sage transition-colors">About</a></li>
+            <li><a href={`${baseUrl}/services`} class="text-neutral-mid hover:text-sage transition-colors">Services</a></li>
+            <li><a href={`${baseUrl}/faq`} class="text-neutral-mid hover:text-sage transition-colors">FAQ & Fees</a></li>
+            <li><a href={`${baseUrl}/contact`} class="text-neutral-mid hover:text-sage transition-colors">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Services Overview -->
+      <div>
+        <h3 class="font-serif text-lg font-semibold mb-4">Services</h3>
+        <ul class="space-y-2 text-sm text-neutral-mid">
+          <li>Individual Therapy</li>
+          <li>Intensives</li>
+          <li>Therapy Groups</li>
+          <li>Professional Training</li>
+          <li>Consultation</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="pt-8 border-t border-slate-deep/50 text-center text-sm text-neutral-mid">
+      <p>&copy; {currentYear} Groundwork Counseling. All rights reserved.</p>
+      <p class="mt-2 text-xs">Nationally Certified Counselor</p>
+    </div>
+  </div>
+</footer>

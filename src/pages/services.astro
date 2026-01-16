@@ -1,0 +1,550 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+
+const baseUrl = '/GroundworkCounseling';
+---
+
+<Layout 
+  title="Services - Professional Counseling Services" 
+  description="Individual therapy, intensives, groups, consultation, training, and retreats. Experiential therapy services in Sandy Springs, GA."
+>
+  <Navigation />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative py-32 overflow-hidden">
+      <div class="absolute inset-0">
+        <img 
+          src={`${baseUrl}/images/services/individual1.png`}
+          alt="Calm therapeutic environment"
+          class="w-full h-full object-cover scale-110"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-charcoal/70 via-charcoal/60 to-neutral-warm"></div>
+      </div>
+      <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-neutral-warm mb-6">
+          Services
+        </h1>
+        <p class="text-xl text-neutral-mid leading-relaxed">
+          Experiential modalities tailored to your unique healing journey
+        </p>
+      </div>
+    </section>
+
+    <!-- Individual Therapy -->
+    <section id="individual" class="py-20 bg-white scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="order-2 md:order-1">
+            <div class="inline-block bg-sage/10 text-sage px-4 py-1 rounded-full text-sm font-medium mb-4">
+              🧘 Individual Therapy
+            </div>
+            <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-6">
+              Individual Therapy
+            </h2>
+            <p class="text-lg text-slate-deep mb-6">
+              Individual therapy is best for those who are able and willing to make an ongoing regular commitment to healing work.
+            </p>
+            
+            <div class="bg-neutral-warm p-6 rounded-lg mb-6">
+              <h3 class="font-semibold text-charcoal mb-4">Session Options</h3>
+              <ul class="space-y-3">
+                <li class="flex items-start">
+                  <svg class="w-6 h-6 text-sage mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                  </svg>
+                  <span class="text-slate-deep">60-minute sessions</span>
+                </li>
+                <li class="flex items-start">
+                  <svg class="w-6 h-6 text-sage mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                  </svg>
+                  <span class="text-slate-deep">90-minute sessions</span>
+                </li>
+                <li class="flex items-start">
+                  <svg class="w-6 h-6 text-sage mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                  </svg>
+                  <span class="text-slate-deep">120-minute sessions</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-sage/5 border-l-4 border-sage p-4 rounded mb-6">
+              <p class="text-sm text-slate-deep">
+                <strong>Frequency:</strong> Weekly or biweekly basis
+              </p>
+            </div>
+
+            <p class="text-slate-deep mb-6">
+              Available both in person and virtually, individual therapy sessions provide a consistent space for exploration, growth, and healing through experiential modalities.
+            </p>
+
+            <a 
+              href={`${baseUrl}/contact`}
+              class="inline-block bg-sage text-white px-6 py-3 rounded-md font-medium hover:bg-sage/90 transition-colors"
+            >
+              Schedule a Session
+            </a>
+          </div>
+
+          <div class="order-1 md:order-2">
+            <div class="grid grid-cols-1 gap-4">
+              <img 
+                src={`${baseUrl}/images/services/individual0.png`}
+                alt="Private therapy room with comfortable seating"
+                class="w-full h-64 object-cover rounded-lg shadow-lg"
+              />
+              <div class="grid grid-cols-2 gap-4">
+                <img 
+                  src={`${baseUrl}/images/services/individual1.png`}
+                  alt="Therapy space detail"
+                  class="w-full h-40 object-cover rounded-lg shadow-md"
+                />
+                <img 
+                  src={`${baseUrl}/images/services/individual2.png`}
+                  alt="Calm counseling environment"
+                  class="w-full h-40 object-cover rounded-lg shadow-md"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intensives -->
+    <section id="intensives" class="py-20 bg-neutral-warm scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <div class="grid grid-cols-1 gap-4">
+              <img 
+                src={`${baseUrl}/images/services/intensive0.png`}
+                alt="Retreat-like intensive therapy space"
+                class="w-full h-64 object-cover rounded-lg shadow-lg"
+              />
+              <div class="grid grid-cols-2 gap-4">
+                <img 
+                  src={`${baseUrl}/images/services/intensive1.png`}
+                  alt="Intensive healing environment"
+                  class="w-full h-40 object-cover rounded-lg shadow-md"
+                />
+                <img 
+                  src={`${baseUrl}/images/services/intensive2.png`}
+                  alt="Quiet space for deep work"
+                  class="w-full h-40 object-cover rounded-lg shadow-md"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="inline-block bg-clay/10 text-clay px-4 py-1 rounded-full text-sm font-medium mb-4">
+              💫 Intensives
+            </div>
+            <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-6">
+              Individual, Couples, & Family Intensives
+            </h2>
+            <p class="text-lg text-slate-deep mb-6">
+              Intensives are ideal for individuals, couples, and families seeking deep, concentrated healing work beyond what weekly therapy sessions can offer.
+            </p>
+            
+            <div class="bg-white p-6 rounded-lg mb-6">
+              <h3 class="font-semibold text-charcoal mb-4">What to Expect</h3>
+              <ul class="space-y-3">
+                <li class="flex items-start">
+                  <svg class="w-6 h-6 text-clay mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                  </svg>
+                  <div>
+                    <strong class="text-charcoal">Duration:</strong>
+                    <span class="text-slate-deep"> 1-4 days</span>
+                  </div>
+                </li>
+                <li class="flex items-start">
+                  <svg class="w-6 h-6 text-clay mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                  </svg>
+                  <div>
+                    <strong class="text-charcoal">Daily commitment:</strong>
+                    <span class="text-slate-deep"> 6-8 hours of healing work every day</span>
+                  </div>
+                </li>
+                <li class="flex items-start">
+                  <svg class="w-6 h-6 text-clay mr-3 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                  </svg>
+                  <div class="text-slate-deep">
+                    Evenings for rest, relaxation, and integration of the day's work
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-clay/5 border-l-4 border-clay p-4 rounded mb-6">
+              <p class="text-sm text-slate-deep">
+                Intensives provide the time and space needed to explore and address issues on a profound level, allowing for deeper healing than weekly sessions alone.
+              </p>
+            </div>
+
+            <a 
+              href={`${baseUrl}/contact`}
+              class="inline-block bg-clay text-white px-6 py-3 rounded-md font-medium hover:bg-clay/90 transition-colors"
+            >
+              Inquire About Intensives
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Groups -->
+    <section id="groups" class="py-20 bg-white scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="order-2 md:order-1">
+            <div class="inline-block bg-sage/10 text-sage px-4 py-1 rounded-full text-sm font-medium mb-4">
+              👥 Therapy Groups
+            </div>
+            <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-6">
+              Therapy Groups
+            </h2>
+            <p class="text-lg text-slate-deep mb-6">
+              Groups are just as therapeutic as individual sessions and provide the added opportunity for connection with peers. Like individual sessions, therapy groups are experiential in nature.
+            </p>
+
+            <div class="bg-neutral-warm p-6 rounded-lg mb-6">
+              <h3 class="font-semibold text-charcoal mb-4">Benefits of Group Therapy</h3>
+              <ul class="space-y-3">
+                <li class="flex items-start">
+                  <div class="w-2 h-2 rounded-full bg-sage mt-2 mr-3 flex-shrink-0"></div>
+                  <span class="text-slate-deep">Shared experiences and mutual support</span>
+                </li>
+                <li class="flex items-start">
+                  <div class="w-2 h-2 rounded-full bg-sage mt-2 mr-3 flex-shrink-0"></div>
+                  <span class="text-slate-deep">Connection with peers facing similar challenges</span>
+                </li>
+                <li class="flex items-start">
+                  <div class="w-2 h-2 rounded-full bg-sage mt-2 mr-3 flex-shrink-0"></div>
+                  <span class="text-slate-deep">Experiential and action-based approaches</span>
+                </li>
+                <li class="flex items-start">
+                  <div class="w-2 h-2 rounded-full bg-sage mt-2 mr-3 flex-shrink-0"></div>
+                  <span class="text-slate-deep">Therapeutic in unique and powerful ways</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-sage/5 border-l-4 border-sage p-4 rounded mb-6">
+              <p class="text-sm text-slate-deep">
+                <strong>Interested in joining a group?</strong> Contact me to inquire about current group options or to be added to a group waiting list.
+              </p>
+            </div>
+
+            <a 
+              href={`${baseUrl}/contact`}
+              class="inline-block bg-sage text-white px-6 py-3 rounded-md font-medium hover:bg-sage/90 transition-colors"
+            >
+              Join Group Waitlist
+            </a>
+          </div>
+
+          <div class="order-1 md:order-2">
+            <div class="grid grid-cols-1 gap-4">
+              <img 
+                src={`${baseUrl}/images/services/group0.png`}
+                alt="Circle of chairs for group therapy"
+                class="w-full h-64 object-cover rounded-lg shadow-lg"
+              />
+              <div class="grid grid-cols-2 gap-4">
+                <img 
+                  src={`${baseUrl}/images/services/group1.png`}
+                  alt="Group therapy space"
+                  class="w-full h-40 object-cover rounded-lg shadow-md"
+                />
+                <img 
+                  src={`${baseUrl}/images/services/group2.png`}
+                  alt="Welcoming group environment"
+                  class="w-full h-40 object-cover rounded-lg shadow-md"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Consultation -->
+    <section id="consultation" class="py-20 bg-gradient-to-br from-neutral-warm to-neutral-mid/20 scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+          <div class="text-center mb-12">
+            <div class="inline-block bg-slate-deep/10 text-slate-deep px-4 py-1 rounded-full text-sm font-medium mb-4">
+              🎯 Consultation
+            </div>
+            <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-6">
+              Experiential Consultation
+            </h2>
+            <p class="text-lg text-slate-deep">
+              To help those who are new to experiential modalities, I provide 60-minute consultation sessions to explore what experiential tools can be easily incorporated into work with clients and teams.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-8 mb-12">
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <h3 class="font-semibold text-charcoal mb-4">For Mental Health Professionals</h3>
+              <p class="text-slate-deep text-sm mb-4">
+                Learn how to integrate experiential techniques into your therapeutic practice, expanding your toolkit and deepening client work.
+              </p>
+              <ul class="space-y-2 text-sm text-slate-deep">
+                <li class="flex items-start">
+                  <div class="w-1.5 h-1.5 rounded-full bg-sage mt-2 mr-2 flex-shrink-0"></div>
+                  <span>Introduction to experiential modalities</span>
+                </li>
+                <li class="flex items-start">
+                  <div class="w-1.5 h-1.5 rounded-full bg-sage mt-2 mr-2 flex-shrink-0"></div>
+                  <span>Practical application strategies</span>
+                </li>
+                <li class="flex items-start">
+                  <div class="w-1.5 h-1.5 rounded-full bg-sage mt-2 mr-2 flex-shrink-0"></div>
+                  <span>Case consultation and support</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <h3 class="font-semibold text-charcoal mb-4">For Organizations & Teams</h3>
+              <p class="text-slate-deep text-sm mb-4">
+                Bring experiential approaches to your organization for team building, conflict resolution, and enhanced collaboration.
+              </p>
+              <ul class="space-y-2 text-sm text-slate-deep">
+                <li class="flex items-start">
+                  <div class="w-1.5 h-1.5 rounded-full bg-sage mt-2 mr-2 flex-shrink-0"></div>
+                  <span>Customized organizational needs</span>
+                </li>
+                <li class="flex items-start">
+                  <div class="w-1.5 h-1.5 rounded-full bg-sage mt-2 mr-2 flex-shrink-0"></div>
+                  <span>Team dynamics and communication</span>
+                </li>
+                <li class="flex items-start">
+                  <div class="w-1.5 h-1.5 rounded-full bg-sage mt-2 mr-2 flex-shrink-0"></div>
+                  <span>Available upon request</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="text-center">
+            <a 
+              href={`${baseUrl}/contact`}
+              class="inline-block bg-slate-deep text-white px-8 py-3 rounded-md font-medium hover:bg-slate-deep/90 transition-colors"
+            >
+              Schedule a Consultation
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Training -->
+    <section id="training" class="py-20 bg-white scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+          <div class="inline-block bg-clay/10 text-clay px-4 py-1 rounded-full text-sm font-medium mb-4">
+            📚 Professional Training
+          </div>
+          <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-6">
+            Professional Training
+          </h2>
+          <p class="text-lg text-slate-deep mb-12">
+            Professional training opportunities available for mental health professionals seeking to enhance their experiential therapy skills.
+          </p>
+
+          <div class="bg-neutral-warm p-8 rounded-lg mb-8">
+            <h3 class="text-xl font-serif font-semibold text-charcoal mb-6">Training Topics Include</h3>
+            <div class="grid md:grid-cols-2 gap-6 text-left">
+              <div>
+                <ul class="space-y-3">
+                  <li class="flex items-start">
+                    <svg class="w-5 h-5 text-clay mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-slate-deep">Psychodrama techniques</span>
+                  </li>
+                  <li class="flex items-start">
+                    <svg class="w-5 h-5 text-clay mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-slate-deep">Art therapy applications</span>
+                  </li>
+                  <li class="flex items-start">
+                    <svg class="w-5 h-5 text-clay mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-slate-deep">Sand tray therapy</span>
+                  </li>
+                </ul>
+              </div>
+              <div>
+                <ul class="space-y-3">
+                  <li class="flex items-start">
+                    <svg class="w-5 h-5 text-clay mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-slate-deep">Brainspotting basics</span>
+                  </li>
+                  <li class="flex items-start">
+                    <svg class="w-5 h-5 text-clay mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-slate-deep">Improvisation in therapy</span>
+                  </li>
+                  <li class="flex items-start">
+                    <svg class="w-5 h-5 text-clay mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                      <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                    </svg>
+                    <span class="text-slate-deep">Play therapy fundamentals</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-clay/5 border-l-4 border-clay p-6 rounded text-left mb-8">
+            <p class="text-slate-deep">
+              <strong>Customized Training:</strong> Training sessions can be tailored to meet the specific needs of your practice, organization, or professional development goals.
+            </p>
+          </div>
+
+          <a 
+            href={`${baseUrl}/contact`}
+            class="inline-block bg-clay text-white px-8 py-3 rounded-md font-medium hover:bg-clay/90 transition-colors"
+          >
+            Request Training Information
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Retreats & Workshops -->
+    <section id="retreats" class="py-20 bg-gradient-to-br from-sage/5 to-neutral-warm scroll-mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+          <div class="inline-block bg-sage/10 text-sage px-4 py-1 rounded-full text-sm font-medium mb-4">
+            🌲 Retreats & Workshops
+          </div>
+          <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-6">
+            Group Retreats and Workshops
+          </h2>
+          <p class="text-lg text-slate-deep mb-12">
+            Specialized retreats and workshops designed for groups seeking therapeutic support, connection, and learning in a retreat setting.
+          </p>
+
+          <div class="grid md:grid-cols-3 gap-6 mb-12">
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <div class="text-3xl mb-4">🏞️</div>
+              <h3 class="font-semibold text-charcoal mb-3">Rest & Connection</h3>
+              <p class="text-sm text-slate-deep">
+                Intentional spaces for groups to disconnect from daily demands and reconnect with themselves and each other.
+              </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <div class="text-3xl mb-4">💚</div>
+              <h3 class="font-semibold text-charcoal mb-3">Therapeutic Support</h3>
+              <p class="text-sm text-slate-deep">
+                Experiential activities and group processes designed to promote healing and personal growth.
+              </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow-md">
+              <div class="text-3xl mb-4">📖</div>
+              <h3 class="font-semibold text-charcoal mb-3">Learning Together</h3>
+              <p class="text-sm text-slate-deep">
+                Skill-building workshops that combine education with experiential practice and group reflection.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-white p-8 rounded-lg shadow-lg mb-8">
+            <h3 class="text-xl font-serif font-semibold text-charcoal mb-4">Ideal For</h3>
+            <div class="grid md:grid-cols-2 gap-6 text-left text-slate-deep">
+              <ul class="space-y-2">
+                <li class="flex items-start">
+                  <div class="w-2 h-2 rounded-full bg-sage mt-2 mr-3 flex-shrink-0"></div>
+                  <span>Professional teams</span>
+                </li>
+                <li class="flex items-start">
+                  <div class="w-2 h-2 rounded-full bg-sage mt-2 mr-3 flex-shrink-0"></div>
+                  <span>Faith communities</span>
+                </li>
+                <li class="flex items-start">
+                  <div class="w-2 h-2 rounded-full bg-sage mt-2 mr-3 flex-shrink-0"></div>
+                  <span>Women's groups</span>
+                </li>
+              </ul>
+              <ul class="space-y-2">
+                <li class="flex items-start">
+                  <div class="w-2 h-2 rounded-full bg-sage mt-2 mr-3 flex-shrink-0"></div>
+                  <span>Support groups</span>
+                </li>
+                <li class="flex items-start">
+                  <div class="w-2 h-2 rounded-full bg-sage mt-2 mr-3 flex-shrink-0"></div>
+                  <span>Educational organizations</span>
+                </li>
+                <li class="flex items-start">
+                  <div class="w-2 h-2 rounded-full bg-sage mt-2 mr-3 flex-shrink-0"></div>
+                  <span>Custom group configurations</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="bg-sage/5 border-l-4 border-sage p-6 rounded text-left mb-8">
+            <p class="text-slate-deep">
+              <strong>Available upon request.</strong> Retreats and workshops are customized based on group size, goals, and desired outcomes. Cost varies based on group needs.
+            </p>
+          </div>
+
+          <a 
+            href={`${baseUrl}/contact`}
+            class="inline-block bg-sage text-white px-8 py-3 rounded-md font-medium hover:bg-sage/90 transition-colors"
+          >
+            Plan a Retreat
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-sage text-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold mb-6">
+          Ready to Get Started?
+        </h2>
+        <p class="text-lg mb-8 text-neutral-warm">
+          Schedule a free 15-minute consultation to discuss which service is right for you.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a 
+            href={`${baseUrl}/contact`}
+            class="inline-block bg-white text-sage px-8 py-3 rounded-md font-semibold hover:bg-neutral-warm transition-colors"
+          >
+            Request Free Consultation
+          </a>
+          <a 
+            href={`${baseUrl}/faq`}
+            class="inline-block bg-transparent border-2 border-white text-white px-8 py-3 rounded-md font-semibold hover:bg-white/10 transition-colors"
+          >
+            View Fees & FAQ
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

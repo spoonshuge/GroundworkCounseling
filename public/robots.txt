@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spoonshuge.github.io/GroundworkCounseling/sitemap-index.xml

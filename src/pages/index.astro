@@ -1,0 +1,289 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+
+const baseUrl = '/GroundworkCounseling';
+---
+
+<Layout title="Professional Counseling Services - Experiential Therapy in Sandy Springs, GA">
+  <Navigation />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative min-h-[600px] flex items-center">
+      <div class="absolute inset-0">
+        <img 
+          src={`${baseUrl}/images/main/room0.png`}
+          alt="Calm therapy office with natural light and comfortable seating"
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-charcoal/80 to-charcoal/40"></div>
+      </div>
+      
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <div class="max-w-2xl">
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-neutral-warm mb-6 leading-tight">
+            Experiential Therapy &<br>Collaborative Counseling
+          </h1>
+          <p class="text-lg md:text-xl text-neutral-mid mb-8 leading-relaxed">
+            Supporting individuals within their current context through experiential modalities and relational care.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a 
+              href={`${baseUrl}/contact`}
+              class="inline-block bg-sage text-white px-8 py-3 rounded-md font-medium hover:bg-sage/90 transition-colors text-center"
+            >
+              Request Free Consultation
+            </a>
+            <a 
+              href={`${baseUrl}/services`}
+              class="inline-block bg-white/10 backdrop-blur-sm text-neutral-warm border border-neutral-mid px-8 py-3 rounded-md font-medium hover:bg-white/20 transition-colors text-center"
+            >
+              Explore Services
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two Promises Section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-4">
+            My Two Promises
+          </h2>
+          <p class="text-lg text-slate-deep max-w-3xl mx-auto">
+            While I make no guarantees about the outcomes of therapy, there are two promises I make to all my clients:
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <!-- First Promise -->
+          <div class="bg-neutral-warm p-8 rounded-lg border-l-4 border-sage">
+            <div class="flex items-start mb-4">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-sage text-white font-serif font-bold text-xl mr-4 flex-shrink-0">
+                1
+              </span>
+              <h3 class="text-xl font-serif font-semibold text-charcoal pt-2">
+                Personal Experience
+              </h3>
+            </div>
+            <p class="text-slate-deep leading-relaxed">
+              Because I am a firm believer that you can only take someone as far as you yourself have gone, I will not ask anything of you that I don't ask of myself. Therefore, <strong>every technique used in session or trainings is one that I have not only been trained in but also experienced personally.</strong>
+            </p>
+          </div>
+
+          <!-- Second Promise -->
+          <div class="bg-neutral-warm p-8 rounded-lg border-l-4 border-clay">
+            <div class="flex items-start mb-4">
+              <span class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-clay text-white font-serif font-bold text-xl mr-4 flex-shrink-0">
+                2
+              </span>
+              <h3 class="text-xl font-serif font-semibold text-charcoal pt-2">
+                Your Autonomy
+              </h3>
+            </div>
+            <p class="text-slate-deep leading-relaxed">
+              I will not suggest anything that I do not believe will be to your benefit. With that said, I let all my clients know that <strong>you always have veto power and all suggestions are invitations.</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-20 bg-neutral-warm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-4">
+            Services Offered
+          </h2>
+          <p class="text-lg text-slate-deep">
+            Experiential modalities tailored to your healing journey
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Individual Therapy -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+            <img 
+              src={`${baseUrl}/images/services/individual0.png`}
+              alt="Quiet therapy room prepared for individual session"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">
+                Individual Therapy
+              </h3>
+              <p class="text-slate-deep mb-4">
+                60-120 minute sessions on a weekly or biweekly basis for ongoing healing work.
+              </p>
+              <a href={`${baseUrl}/services#individual`} class="text-sage font-medium hover:underline">
+                Learn more →
+              </a>
+            </div>
+          </div>
+
+          <!-- Intensives -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+            <img 
+              src={`${baseUrl}/images/services/intensive0.png`}
+              alt="Retreat-like space for intensive therapy sessions"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">
+                Intensives
+              </h3>
+              <p class="text-slate-deep mb-4">
+                1-4 day deep healing sessions with 6-8 hours of therapeutic work daily.
+              </p>
+              <a href={`${baseUrl}/services#intensives`} class="text-sage font-medium hover:underline">
+                Learn more →
+              </a>
+            </div>
+          </div>
+
+          <!-- Groups -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+            <img 
+              src={`${baseUrl}/images/services/group0.png`}
+              alt="Circle of chairs ready for group therapy"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">
+                Therapy Groups
+              </h3>
+              <p class="text-slate-deep mb-4">
+                Experiential group therapy providing therapeutic support and peer connection.
+              </p>
+              <a href={`${baseUrl}/services#groups`} class="text-sage font-medium hover:underline">
+                Learn more →
+              </a>
+            </div>
+          </div>
+
+          <!-- Consultation -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+            <img 
+              src={`${baseUrl}/images/approach/img0.png`}
+              alt="Professional consultation materials"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">
+                Experiential Consultation
+              </h3>
+              <p class="text-slate-deep mb-4">
+                60-minute sessions exploring experiential tools for your practice.
+              </p>
+              <a href={`${baseUrl}/services#consultation`} class="text-sage font-medium hover:underline">
+                Learn more →
+              </a>
+            </div>
+          </div>
+
+          <!-- Training -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+            <img 
+              src={`${baseUrl}/images/approach/img1.png`}
+              alt="Training and professional development setting"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">
+                Professional Training
+              </h3>
+              <p class="text-slate-deep mb-4">
+                Enhanced experiential therapy skills for mental health professionals.
+              </p>
+              <a href={`${baseUrl}/services#training`} class="text-sage font-medium hover:underline">
+                Learn more →
+              </a>
+            </div>
+          </div>
+
+          <!-- Retreats & Workshops -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+            <img 
+              src={`${baseUrl}/images/services/group2.png`}
+              alt="Retreat and workshop environment"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">
+                Retreats & Workshops
+              </h3>
+              <p class="text-slate-deep mb-4">
+                Group retreats for therapeutic support, connection, and learning.
+              </p>
+              <a href={`${baseUrl}/services#retreats`} class="text-sage font-medium hover:underline">
+                Learn more →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-sage text-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold mb-6">
+          Ready to Begin Your Healing Journey?
+        </h2>
+        <p class="text-lg mb-8 text-neutral-warm">
+          Schedule a free 15-minute consultation to discuss how experiential therapy can support you.
+        </p>
+        <a 
+          href={`${baseUrl}/contact`}
+          class="inline-block bg-white text-sage px-8 py-3 rounded-md font-semibold hover:bg-neutral-warm transition-colors"
+        >
+          Request a Free Consultation
+        </a>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-3xl font-serif font-bold text-charcoal mb-6">
+              Location & Accessibility
+            </h2>
+            <address class="not-italic text-slate-deep mb-6">
+              <p class="text-lg font-medium mb-2">Sandy Springs Office</p>
+              <p>6065 Lake Forrest Drive NW<br>Suite 250<br>Sandy Springs, GA 30328</p>
+            </address>
+            <div class="bg-clay/10 border-l-4 border-clay p-4 rounded mb-6">
+              <p class="text-sm text-slate-deep">
+                <strong>Accessibility Note:</strong> The building requires stairs to access the office on the second floor. For those with mobility issues, <strong>virtual sessions and home visits are available.</strong>
+              </p>
+            </div>
+            <a 
+              href="https://www.google.com/maps/search/?api=1&query=6065+Lake+Forrest+Drive+NW+Suite+250+Sandy+Springs+GA+30328"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-block bg-slate-deep text-white px-6 py-2 rounded-md hover:bg-slate-deep/90 transition-colors"
+            >
+              Open in Maps
+            </a>
+          </div>
+          <div class="hidden md:block">
+            <img 
+              src={`${baseUrl}/images/contactFAQ/contact0.png`}
+              alt="Professional office building exterior"
+              class="rounded-lg shadow-lg w-full"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

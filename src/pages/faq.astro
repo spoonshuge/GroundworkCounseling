@@ -1,0 +1,356 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+
+const baseUrl = '/GroundworkCounseling';
+---
+
+<Layout 
+  title="FAQ & Fees - Professional Counseling Services" 
+  description="Frequently asked questions and fee information for therapy services. Private-pay practice in Sandy Springs, GA."
+>
+  <Navigation />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative py-32 overflow-hidden">
+      <div class="absolute inset-0">
+        <img 
+          src={`${baseUrl}/images/main/room1.png`}
+          alt="Professional office environment"
+          class="w-full h-full object-cover scale-110"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-charcoal/70 via-charcoal/60 to-neutral-warm"></div>
+      </div>
+      <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-neutral-warm mb-6">
+          FAQ & Fees
+        </h1>
+        <p class="text-xl text-neutral-mid leading-relaxed">
+          Common questions and transparent pricing information
+        </p>
+      </div>
+    </section>
+
+    <!-- Fees Section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-12 text-center">
+          Fees
+        </h2>
+
+        <!-- Desktop Table -->
+        <div class="hidden md:block overflow-x-auto mb-12">
+          <table class="w-full bg-neutral-warm rounded-lg overflow-hidden shadow-lg">
+            <thead class="bg-sage text-white">
+              <tr>
+                <th class="px-6 py-4 text-left text-lg font-semibold">Service</th>
+                <th class="px-6 py-4 text-left text-lg font-semibold">Rate</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-neutral-mid">
+              <tr class="hover:bg-white transition-colors">
+                <td class="px-6 py-4">
+                  <div class="font-semibold text-charcoal">Individual Therapy & Coaching</div>
+                </td>
+                <td class="px-6 py-4 text-slate-deep font-medium">
+                  $150 per 60-minute session
+                </td>
+              </tr>
+              <tr class="hover:bg-white transition-colors">
+                <td class="px-6 py-4">
+                  <div class="font-semibold text-charcoal mb-2">Intensives</div>
+                  <ul class="text-sm text-slate-deep space-y-1 pl-4">
+                    <li class="list-disc">Single-day intensive</li>
+                    <li class="list-disc">Two-day intensive</li>
+                    <li class="list-disc">Three or more day intensive</li>
+                  </ul>
+                </td>
+                <td class="px-6 py-4 text-slate-deep">
+                  <div class="space-y-2">
+                    <div class="font-medium">$1,500 per day</div>
+                    <div class="font-medium">$1,400 per day</div>
+                    <div class="font-medium">$1,200 per day</div>
+                  </div>
+                </td>
+              </tr>
+              <tr class="hover:bg-white transition-colors">
+                <td class="px-6 py-4">
+                  <div class="font-semibold text-charcoal">Therapy Groups</div>
+                </td>
+                <td class="px-6 py-4 text-slate-deep font-medium">
+                  Cost varies based on group
+                </td>
+              </tr>
+              <tr class="hover:bg-white transition-colors">
+                <td class="px-6 py-4">
+                  <div class="font-semibold text-charcoal">Consultation</div>
+                </td>
+                <td class="px-6 py-4 text-slate-deep font-medium">
+                  $150 per hour
+                </td>
+              </tr>
+              <tr class="hover:bg-white transition-colors">
+                <td class="px-6 py-4">
+                  <div class="font-semibold text-charcoal">Training</div>
+                </td>
+                <td class="px-6 py-4 text-slate-deep font-medium">
+                  $1,500 per day
+                </td>
+              </tr>
+              <tr class="hover:bg-white transition-colors">
+                <td class="px-6 py-4">
+                  <div class="font-semibold text-charcoal">Group Retreats & Workshops</div>
+                </td>
+                <td class="px-6 py-4 text-slate-deep font-medium">
+                  Cost varies based on group
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Mobile Cards -->
+        <div class="md:hidden space-y-4 mb-12">
+          <div class="bg-neutral-warm rounded-lg shadow-lg p-6 border-l-4 border-sage">
+            <h3 class="font-semibold text-charcoal mb-2">Individual Therapy & Coaching</h3>
+            <p class="text-slate-deep font-medium">$150 per 60-minute session</p>
+          </div>
+
+          <div class="bg-neutral-warm rounded-lg shadow-lg p-6 border-l-4 border-clay">
+            <h3 class="font-semibold text-charcoal mb-3">Intensives</h3>
+            <div class="space-y-2 text-sm text-slate-deep">
+              <div class="flex justify-between">
+                <span>Single-day intensive</span>
+                <span class="font-medium">$1,500/day</span>
+              </div>
+              <div class="flex justify-between">
+                <span>Two-day intensive</span>
+                <span class="font-medium">$1,400/day</span>
+              </div>
+              <div class="flex justify-between">
+                <span>Three or more day intensive</span>
+                <span class="font-medium">$1,200/day</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-neutral-warm rounded-lg shadow-lg p-6 border-l-4 border-sage">
+            <h3 class="font-semibold text-charcoal mb-2">Therapy Groups</h3>
+            <p class="text-slate-deep">Cost varies based on group</p>
+          </div>
+
+          <div class="bg-neutral-warm rounded-lg shadow-lg p-6 border-l-4 border-sage">
+            <h3 class="font-semibold text-charcoal mb-2">Consultation</h3>
+            <p class="text-slate-deep font-medium">$150 per hour</p>
+          </div>
+
+          <div class="bg-neutral-warm rounded-lg shadow-lg p-6 border-l-4 border-clay">
+            <h3 class="font-semibold text-charcoal mb-2">Training</h3>
+            <p class="text-slate-deep font-medium">$1,500 per day</p>
+          </div>
+
+          <div class="bg-neutral-warm rounded-lg shadow-lg p-6 border-l-4 border-sage">
+            <h3 class="font-semibold text-charcoal mb-2">Group Retreats & Workshops</h3>
+            <p class="text-slate-deep">Cost varies based on group</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-neutral-warm">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-12 text-center">
+          Frequently Asked Questions
+        </h2>
+
+        <div class="space-y-6">
+          <!-- FAQ 1 -->
+          <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+            <h3 class="text-xl font-serif font-semibold text-charcoal mb-4 flex items-start">
+              <span class="text-sage mr-3 flex-shrink-0">❓</span>
+              What services do you offer?
+            </h3>
+            <div class="pl-8 space-y-4 text-slate-deep">
+              <div>
+                <h4 class="font-semibold mb-1">Individual Therapy</h4>
+                <ul class="text-sm space-y-1 pl-4">
+                  <li class="list-disc">Available in person and virtually</li>
+                  <li class="list-disc">Ideal for individuals seeking consistent, shorter sessions</li>
+                  <li class="list-disc">Sessions are 60-120 minutes</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-semibold mb-1">Individual, Couples, & Family Intensives</h4>
+                <ul class="text-sm space-y-1 pl-4">
+                  <li class="list-disc">Ideal for those seeking a more in-depth process in a shorter time frame</li>
+                  <li class="list-disc">Intensives range from 1-4 days with 6-8 hours of therapeutic work each day</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-semibold mb-1">Therapy Groups</h4>
+                <p class="text-sm">Inquire about group options. If you are interested in being added to a group waiting list, please contact me.</p>
+              </div>
+              <div>
+                <h4 class="font-semibold mb-1">Experiential Consultation</h4>
+                <p class="text-sm">Available upon request, specifically designed for organizational and group needs.</p>
+              </div>
+              <div>
+                <h4 class="font-semibold mb-1">Training</h4>
+                <p class="text-sm">Professional development opportunities for therapists and counselors.</p>
+              </div>
+              <div>
+                <h4 class="font-semibold mb-1">Group Retreats and Workshops</h4>
+                <p class="text-sm">Available upon request, ideal for groups looking for rest, connection, therapeutic support, and learning.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+            <h3 class="text-xl font-serif font-semibold text-charcoal mb-4 flex items-start">
+              <span class="text-sage mr-3 flex-shrink-0">🏥</span>
+              Do you take insurance?
+            </h3>
+            <div class="pl-8 text-slate-deep space-y-3">
+              <p>
+                I am a <strong>private-pay practice</strong>, and do not currently accept insurance. However, several clients seek reimbursement through "out-of-network" coverage.
+              </p>
+              <div class="bg-sage/5 border-l-4 border-sage p-4 rounded">
+                <p class="text-sm">
+                  I encourage all clients to check with their benefits to see if services are eligible for reimbursement. If so, I am happy to provide you with a <strong>"super bill"</strong> which can be submitted to your insurance company for potential reimbursement.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+            <h3 class="text-xl font-serif font-semibold text-charcoal mb-4 flex items-start">
+              <span class="text-sage mr-3 flex-shrink-0">💳</span>
+              What forms of payment do you accept?
+            </h3>
+            <div class="pl-8 text-slate-deep space-y-3">
+              <p>
+                I use a platform called <strong>Simple Practice</strong> where you will be able to set up billing information through a client portal. At the time of the session, the credit/debit card on file will be charged unless alternative forms of payment have been previously agreed upon.
+              </p>
+              <div class="bg-neutral-warm p-4 rounded">
+                <p class="font-semibold mb-2 text-charcoal">Accepted Payment Methods:</p>
+                <ul class="text-sm space-y-1">
+                  <li class="flex items-center">
+                    <span class="w-2 h-2 rounded-full bg-sage mr-2"></span>
+                    Credit/Debit Card (via Simple Practice)
+                  </li>
+                  <li class="flex items-center">
+                    <span class="w-2 h-2 rounded-full bg-sage mr-2"></span>
+                    Cash
+                  </li>
+                  <li class="flex items-center">
+                    <span class="w-2 h-2 rounded-full bg-sage mr-2"></span>
+                    Check
+                  </li>
+                  <li class="flex items-center">
+                    <span class="w-2 h-2 rounded-full bg-sage mr-2"></span>
+                    Venmo
+                  </li>
+                  <li class="flex items-center">
+                    <span class="w-2 h-2 rounded-full bg-sage mr-2"></span>
+                    PayPal
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+            <h3 class="text-xl font-serif font-semibold text-charcoal mb-4 flex items-start">
+              <span class="text-sage mr-3 flex-shrink-0">👨‍👩‍👧‍👦</span>
+              Do you work with couples or families?
+            </h3>
+            <div class="pl-8 text-slate-deep space-y-3">
+              <p>
+                Because I have found that multiple therapy participants are best served in more intensive healing settings, I only work with <strong>couples in intensive settings</strong> such as 2-4 day intensives.
+              </p>
+              <p>
+                I do offer <strong>family sessions</strong> in 90-120 minute blocks.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+            <h3 class="text-xl font-serif font-semibold text-charcoal mb-4 flex items-start">
+              <span class="text-sage mr-3 flex-shrink-0">📍</span>
+              Where are you located?
+            </h3>
+            <div class="pl-8 text-slate-deep space-y-4">
+              <div>
+                <p class="font-semibold text-charcoal mb-2">Physical Office:</p>
+                <address class="not-italic text-sm bg-neutral-warm p-4 rounded">
+                  6065 Lake Forrest Drive NW<br>
+                  Suite 250<br>
+                  Sandy Springs, GA 30328
+                </address>
+              </div>
+              <div class="bg-clay/10 border-l-4 border-clay p-4 rounded">
+                <p class="text-sm">
+                  <strong>⚠️ Accessibility Note:</strong> The building requires stairs to access my office on the second floor. Therefore, for those who have mobility issues, <strong>virtual sessions</strong> and <strong>home visits</strong> are available.
+                </p>
+              </div>
+              <a 
+                href="https://www.google.com/maps/search/?api=1&query=6065+Lake+Forrest+Drive+NW+Suite+250+Sandy+Springs+GA+30328"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-block bg-sage text-white px-6 py-2 rounded-md hover:bg-sage/90 transition-colors text-sm"
+              >
+                Open in Maps →
+              </a>
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+            <h3 class="text-xl font-serif font-semibold text-charcoal mb-4 flex items-start">
+              <span class="text-sage mr-3 flex-shrink-0">🤔</span>
+              What is the next step if I have more questions or am unsure?
+            </h3>
+            <div class="pl-8 text-slate-deep space-y-4">
+              <p>
+                You can schedule a <strong>free 15-minute consultation</strong>.
+              </p>
+              <a 
+                href={`${baseUrl}/contact`}
+                class="inline-block bg-sage text-white px-6 py-3 rounded-md hover:bg-sage/90 transition-colors font-medium"
+              >
+                Request a Consultation →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-sage to-sage/90 text-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold mb-6">
+          Still Have Questions?
+        </h2>
+        <p class="text-lg mb-8 text-neutral-warm">
+          Schedule a free 15-minute consultation to discuss your needs and how I can support you.
+        </p>
+        <a 
+          href={`${baseUrl}/contact`}
+          class="inline-block bg-white text-sage px-8 py-3 rounded-md font-semibold hover:bg-neutral-warm transition-colors"
+        >
+          Request Free Consultation
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

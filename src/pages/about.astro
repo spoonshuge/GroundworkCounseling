@@ -1,0 +1,371 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navigation from '../components/Navigation.astro';
+import Footer from '../components/Footer.astro';
+
+const baseUrl = '/GroundworkCounseling';
+---
+
+<Layout 
+  title="About - Professional Counseling Services" 
+  description="Learn about my journey as an experiential therapist, my approach to counseling, and the areas of focus in my practice."
+>
+  <Navigation />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="relative py-32 overflow-hidden">
+      <div class="absolute inset-0">
+        <img 
+          src={`${baseUrl}/images/about/aboutAi0.png`}
+          alt="Peaceful therapy setting"
+          class="w-full h-full object-cover scale-110"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-charcoal/70 via-charcoal/60 to-neutral-warm"></div>
+      </div>
+      <div class="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-neutral-warm mb-6 text-center">
+          About My Practice
+        </h1>
+        <p class="text-xl text-neutral-mid text-center leading-relaxed">
+          An experiential therapist and collaborative, relationally-oriented counselor supporting individuals within their current context.
+        </p>
+      </div>
+    </section>
+
+    <!-- Who Am I Section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-6">
+              Who Am I
+            </h2>
+            <div class="prose prose-lg text-slate-deep space-y-4">
+              <p>
+                I am an <strong>experiential therapist</strong> and <strong>collaborative, relationally-oriented counselor</strong> who seeks to support individuals within their current context.
+              </p>
+              <p>
+                While I make no guarantees about the outcomes of therapy, there are <strong>two promises</strong> I make to all my clients:
+              </p>
+              <div class="bg-sage/10 border-l-4 border-sage p-4 rounded my-6">
+                <p class="font-medium text-charcoal mb-2">First Promise:</p>
+                <p class="text-sm">
+                  Because I am a firm believer that you can only take someone as far as you yourself have gone, I will not ask anything of you that I don't ask of myself. Therefore, every technique used in session or trainings is one that I have not only been trained in but also experienced personally.
+                </p>
+              </div>
+              <div class="bg-clay/10 border-l-4 border-clay p-4 rounded my-6">
+                <p class="font-medium text-charcoal mb-2">Second Promise:</p>
+                <p class="text-sm">
+                  I will not suggest anything that I do not believe will be to your benefit. With that said, I let all my clients know that you always have veto power and all suggestions are invitations.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="flex justify-center">
+            <img 
+              src={`${baseUrl}/images/about/320x400-simpson.jpeg`}
+              alt="Professional therapist portrait"
+              class="rounded-lg shadow-xl max-w-sm w-full"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Journey Section -->
+    <section class="py-20 bg-neutral-warm">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-12 text-center">
+          My Journey
+        </h2>
+        
+        <div class="space-y-8">
+          <!-- Timeline Item 1 -->
+          <div class="flex gap-6">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-sage flex items-center justify-center text-white font-bold">
+              1
+            </div>
+            <div class="flex-1 bg-white p-6 rounded-lg shadow-sm">
+              <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">
+                Hendrix College
+              </h3>
+              <p class="text-slate-deep">
+                Obtained my psychology degree, laying the foundation for understanding human behavior and mental processes.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="flex gap-6">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-sage flex items-center justify-center text-white font-bold">
+              2
+            </div>
+            <div class="flex-1 bg-white p-6 rounded-lg shadow-sm">
+              <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">
+                Emory University's Candler School of Theology
+              </h3>
+              <p class="text-slate-deep mb-3">
+                Earned my <strong>Master of Divinity</strong>, integrating spiritual and existential perspectives into my understanding of the human experience.
+              </p>
+              <p class="text-sm text-slate-deep/80">
+                During this time, I grounded my academic work in community-based service at Crossroads Community Ministries, Oakhurst Baptist Church, and Genesis Family Shelter.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="flex gap-6">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-sage flex items-center justify-center text-white font-bold">
+              3
+            </div>
+            <div class="flex-1 bg-white p-6 rounded-lg shadow-sm">
+              <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">
+                Non-Profit Sector
+              </h3>
+              <p class="text-slate-deep">
+                Served as program developer and administrator, gaining valuable experience in systems thinking and community support.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 4 -->
+          <div class="flex gap-6">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-sage flex items-center justify-center text-white font-bold">
+              4
+            </div>
+            <div class="flex-1 bg-white p-6 rounded-lg shadow-sm">
+              <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">
+                Mercer University
+              </h3>
+              <p class="text-slate-deep">
+                Realizing I wanted to work more closely with individuals, I returned to school to earn my <strong>Master's Degree in Clinical Mental Health Counseling</strong>.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 5 -->
+          <div class="flex gap-6">
+            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-clay flex items-center justify-center text-white font-bold">
+              5
+            </div>
+            <div class="flex-1 bg-white p-6 rounded-lg shadow-sm border-2 border-clay">
+              <h3 class="text-xl font-serif font-semibold text-charcoal mb-3">
+                Nationally Certified Counselor
+              </h3>
+              <p class="text-slate-deep mb-3">
+                Completed my training and early clinical experience at Genesis Family Shelter and Compass Consulting.
+              </p>
+              <p class="text-slate-deep">
+                These days, I enjoy working with clients, especially in intensives, and providing experiential consultation and training to those hoping to bring more action into their therapeutic practice.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Areas of Focus Section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-12 text-center">
+          Areas of Focus
+        </h2>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-neutral-warm p-6 rounded-lg border-l-4 border-sage">
+            <h3 class="text-lg font-semibold text-charcoal mb-2">Individuals</h3>
+            <p class="text-slate-deep text-sm">Children, Adolescents, and Adults</p>
+          </div>
+          
+          <div class="bg-neutral-warm p-6 rounded-lg border-l-4 border-sage">
+            <h3 class="text-lg font-semibold text-charcoal mb-2">Women's Issues</h3>
+            <p class="text-slate-deep text-sm">Relational Concerns</p>
+          </div>
+          
+          <div class="bg-neutral-warm p-6 rounded-lg border-l-4 border-sage">
+            <h3 class="text-lg font-semibold text-charcoal mb-2">Grief & Loss</h3>
+            <p class="text-slate-deep text-sm">Processing and healing</p>
+          </div>
+          
+          <div class="bg-neutral-warm p-6 rounded-lg border-l-4 border-sage">
+            <h3 class="text-lg font-semibold text-charcoal mb-2">Trauma</h3>
+            <p class="text-slate-deep text-sm">Trauma-informed care</p>
+          </div>
+          
+          <div class="bg-neutral-warm p-6 rounded-lg border-l-4 border-sage">
+            <h3 class="text-lg font-semibold text-charcoal mb-2">Creative Counseling</h3>
+            <p class="text-slate-deep text-sm">Experiential therapeutic approaches</p>
+          </div>
+          
+          <div class="bg-neutral-warm p-6 rounded-lg border-l-4 border-sage">
+            <h3 class="text-lg font-semibold text-charcoal mb-2">Groups</h3>
+            <p class="text-slate-deep text-sm">Therapeutic group work</p>
+          </div>
+          
+          <div class="bg-neutral-warm p-6 rounded-lg border-l-4 border-sage">
+            <h3 class="text-lg font-semibold text-charcoal mb-2">Substance Abuse</h3>
+            <p class="text-slate-deep text-sm">Recovery promotion</p>
+          </div>
+          
+          <div class="bg-neutral-warm p-6 rounded-lg border-l-4 border-sage">
+            <h3 class="text-lg font-semibold text-charcoal mb-2">Parenting</h3>
+            <p class="text-slate-deep text-sm">Support and guidance</p>
+          </div>
+          
+          <div class="bg-neutral-warm p-6 rounded-lg border-l-4 border-sage">
+            <h3 class="text-lg font-semibold text-charcoal mb-2">Depression & Anxiety</h3>
+            <p class="text-slate-deep text-sm">Evidence-based treatment</p>
+          </div>
+          
+          <div class="bg-neutral-warm p-6 rounded-lg border-l-4 border-sage">
+            <h3 class="text-lg font-semibold text-charcoal mb-2">Life Transitions</h3>
+            <p class="text-slate-deep text-sm">Adjustment and adaptation</p>
+          </div>
+          
+          <div class="bg-neutral-warm p-6 rounded-lg border-l-4 border-sage">
+            <h3 class="text-lg font-semibold text-charcoal mb-2">Mindfulness</h3>
+            <p class="text-slate-deep text-sm">Present-moment awareness</p>
+          </div>
+          
+          <div class="bg-neutral-warm p-6 rounded-lg border-l-4 border-sage">
+            <h3 class="text-lg font-semibold text-charcoal mb-2">Spirituality</h3>
+            <p class="text-slate-deep text-sm">Existential exploration</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Approach Section -->
+    <section class="py-20 bg-gradient-to-br from-sage/5 to-clay/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold text-charcoal mb-12 text-center">
+          My Approach
+        </h2>
+        
+        <div class="max-w-4xl mx-auto mb-12">
+          <p class="text-lg text-slate-deep leading-relaxed mb-6">
+            I use <strong>experiential modalities</strong> to integrate humanistic, existential, and systems theories with cognitive, behavioral, and solution-focused techniques.
+          </p>
+          <p class="text-lg text-slate-deep leading-relaxed">
+            I seek to work with clients to identify strengths, better utilize available resources, and work through challenges that pose obstacles to fulfilling life and relationships.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-lg p-8 md:p-12 mb-12">
+          <h3 class="text-2xl font-serif font-semibold text-charcoal mb-6 text-center">
+            Experiential Modalities
+          </h3>
+          <p class="text-slate-deep mb-8 text-center">
+            Rather than providing traditional talk therapy, I integrate practices of mindfulness and experiential approaches such as:
+          </p>
+          
+          <div class="grid md:grid-cols-2 gap-8">
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-3 h-3 rounded-full bg-sage mt-2 mr-4"></div>
+              <div>
+                <h4 class="font-semibold text-charcoal mb-1">Psychodrama</h4>
+                <p class="text-sm text-slate-deep">Action-based therapy exploring roles and relationships</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-3 h-3 rounded-full bg-sage mt-2 mr-4"></div>
+              <div>
+                <h4 class="font-semibold text-charcoal mb-1">Art Therapy</h4>
+                <p class="text-sm text-slate-deep">Creative expression for emotional processing</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-3 h-3 rounded-full bg-sage mt-2 mr-4"></div>
+              <div>
+                <h4 class="font-semibold text-charcoal mb-1">Music Therapy</h4>
+                <p class="text-sm text-slate-deep">Sound and rhythm for healing and connection</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-3 h-3 rounded-full bg-sage mt-2 mr-4"></div>
+              <div>
+                <h4 class="font-semibold text-charcoal mb-1">Improvisation</h4>
+                <p class="text-sm text-slate-deep">Spontaneous exploration and expression</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-3 h-3 rounded-full bg-sage mt-2 mr-4"></div>
+              <div>
+                <h4 class="font-semibold text-charcoal mb-1">Sand Tray Therapy</h4>
+                <p class="text-sm text-slate-deep">Symbolic representation of inner worlds</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-3 h-3 rounded-full bg-sage mt-2 mr-4"></div>
+              <div>
+                <h4 class="font-semibold text-charcoal mb-1">Brainspotting</h4>
+                <p class="text-sm text-slate-deep">Body-based processing of trauma</p>
+              </div>
+            </div>
+            
+            <div class="flex items-start">
+              <div class="flex-shrink-0 w-3 h-3 rounded-full bg-sage mt-2 mr-4"></div>
+              <div>
+                <h4 class="font-semibold text-charcoal mb-1">Play Therapy</h4>
+                <p class="text-sm text-slate-deep">Child-centered healing through play</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Images Grid -->
+        <div class="grid md:grid-cols-3 gap-6">
+          <img 
+            src={`${baseUrl}/images/approach/img0.png`}
+            alt="Art therapy materials prepared for session"
+            class="w-full h-64 object-cover rounded-lg shadow-md"
+          />
+          <img 
+            src={`${baseUrl}/images/approach/img1.png`}
+            alt="Sand tray therapy setup"
+            class="w-full h-64 object-cover rounded-lg shadow-md"
+          />
+          <img 
+            src={`${baseUrl}/images/approach/img2.png`}
+            alt="Therapeutic tools and materials"
+            class="w-full h-64 object-cover rounded-lg shadow-md"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-sage text-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold mb-6">
+          Ready to Learn More?
+        </h2>
+        <p class="text-lg mb-8 text-neutral-warm">
+          Explore my services or schedule a free consultation to discuss how experiential therapy can support your journey.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a 
+            href={`${baseUrl}/services`}
+            class="inline-block bg-white text-sage px-8 py-3 rounded-md font-semibold hover:bg-neutral-warm transition-colors"
+          >
+            View Services
+          </a>
+          <a 
+            href={`${baseUrl}/contact`}
+            class="inline-block bg-transparent border-2 border-white text-white px-8 py-3 rounded-md font-semibold hover:bg-white/10 transition-colors"
+          >
+            Request Consultation
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
